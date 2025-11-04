@@ -1,0 +1,18 @@
+--- a/pytdx/parser/get_block_info.py
++++ b/pytdx/parser/get_block_info.py
+@@ -60,7 +60,14 @@ def get_and_parse_block_info(client, blockfile):
+     file_content = bytearray()
+     for seg in range(chuncks):
+         start = seg * one_chunk
+-        piece_data = client.get_block_info(blockfile, start, size)
++        chunk_size = min(one_chunk, size - start)
++        if chunk_size <= 0:
++            break
++        piece_data = client.get_block_info(blockfile, start, chunk_size)
++        if not piece_data:
++            break
++        if len(piece_data) > chunk_size:
++            piece_data = piece_data[:chunk_size]
+         file_content.extend(piece_data)
+ 
+     return BlockReader().get_data(file_content, BlockReader_TYPE_FLAT)
