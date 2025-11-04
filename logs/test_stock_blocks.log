@@ -1,0 +1,240 @@
+2025-10-31 17:11:42 - test_stock_blocks - INFO - 开始测试股票 603043 的板块信息获取
+2025-10-31 17:11:42 - test_stock_blocks - INFO - 尝试连接到服务器: 119.147.212.81:7709
+2025-10-31 17:11:47 - test_stock_blocks - INFO - 尝试连接到服务器: 180.153.18.170:7709
+2025-10-31 17:11:47 - test_stock_blocks - INFO - 成功连接到服务器: 180.153.18.170:7709
+2025-10-31 17:11:48 - test_stock_blocks - ERROR - 获取 行业板块 失败: 'gbk' codec can't encode character '\u26a0' in position 4: illegal multibyte sequence
+Traceback (most recent call last):
+  File "test_single_stock_blocks.py", line 140, in test_single_stock_blocks
+    print(f"\n  ⚠️ 没有找到有效的板块信息")
+UnicodeEncodeError: 'gbk' codec can't encode character '\u26a0' in position 4: illegal multibyte sequence
+2025-10-31 17:11:51 - test_stock_blocks - ERROR - 获取 概念板块 失败: 'gbk' codec can't encode character '\u26a0' in position 4: illegal multibyte sequence
+Traceback (most recent call last):
+  File "test_single_stock_blocks.py", line 140, in test_single_stock_blocks
+    print(f"\n  ⚠️ 没有找到有效的板块信息")
+UnicodeEncodeError: 'gbk' codec can't encode character '\u26a0' in position 4: illegal multibyte sequence
+2025-10-31 17:11:52 - test_stock_blocks - ERROR - 获取 地区板块 失败: 'gbk' codec can't encode character '\u26a0' in position 4: illegal multibyte sequence
+Traceback (most recent call last):
+  File "test_single_stock_blocks.py", line 140, in test_single_stock_blocks
+    print(f"\n  ⚠️ 没有找到有效的板块信息")
+UnicodeEncodeError: 'gbk' codec can't encode character '\u26a0' in position 4: illegal multibyte sequence
+2025-10-31 17:11:52 - test_stock_blocks - ERROR - 测试过程中发生错误: 'gbk' codec can't encode character '\u26a0' in position 2: illegal multibyte sequence
+Traceback (most recent call last):
+  File "test_single_stock_blocks.py", line 172, in test_single_stock_blocks
+    print(f"\n⚠️  警告: 该股票没有任何板块信息！")
+UnicodeEncodeError: 'gbk' codec can't encode character '\u26a0' in position 2: illegal multibyte sequence
+2025-10-31 17:11:52 - test_stock_blocks - INFO - 已断开服务器连接
+2025-10-31 17:12:13 - test_stock_blocks - INFO - 开始测试股票 603043 的板块信息获取
+2025-10-31 17:12:13 - test_stock_blocks - INFO - 尝试连接到服务器: 119.147.212.81:7709
+2025-10-31 17:12:18 - test_stock_blocks - INFO - 尝试连接到服务器: 180.153.18.170:7709
+2025-10-31 17:12:18 - test_stock_blocks - INFO - 成功连接到服务器: 180.153.18.170:7709
+2025-10-31 17:12:24 - test_stock_blocks - INFO - 已断开服务器连接
+2025-10-31 17:13:30 - test_stock_blocks - INFO - 开始测试股票 603043 的板块信息获取
+2025-10-31 17:13:30 - test_stock_blocks - INFO - 尝试连接到服务器: 119.147.212.81:7709
+2025-10-31 17:13:35 - test_stock_blocks - INFO - 尝试连接到服务器: 180.153.18.170:7709
+2025-10-31 17:13:35 - test_stock_blocks - INFO - 成功连接到服务器: 180.153.18.170:7709
+2025-10-31 17:13:40 - test_stock_blocks - INFO - 已断开服务器连接
+2025-10-31 17:20:01 - test_stock_blocks - INFO - 开始测试股票 603043 的板块信息获取
+2025-10-31 17:20:01 - test_stock_blocks - INFO - 尝试连接到服务器: 119.147.212.81:7709
+2025-10-31 17:20:06 - test_stock_blocks - INFO - 尝试连接到服务器: 180.153.18.170:7709
+2025-10-31 17:20:06 - test_stock_blocks - INFO - 成功连接到服务器: 180.153.18.170:7709
+2025-10-31 17:20:11 - test_stock_blocks - INFO - 已断开服务器连接
+2025-10-31 17:21:22 - test_stock_blocks - INFO - 开始测试股票 603043 的板块信息获取
+2025-10-31 17:21:22 - test_stock_blocks - INFO - 尝试连接到服务器: 119.147.212.81:7709
+2025-10-31 17:21:27 - test_stock_blocks - INFO - 尝试连接到服务器: 180.153.18.170:7709
+2025-10-31 17:21:28 - test_stock_blocks - INFO - 成功连接到服务器: 180.153.18.170:7709
+2025-10-31 17:21:38 - test_stock_blocks - INFO - 已断开服务器连接
+2025-10-31 17:21:52 - test_stock_blocks - INFO - 开始测试股票 000001 的板块信息获取
+2025-10-31 17:21:52 - test_stock_blocks - INFO - 尝试连接到服务器: 119.147.212.81:7709
+2025-10-31 17:21:57 - test_stock_blocks - INFO - 尝试连接到服务器: 180.153.18.170:7709
+2025-10-31 17:21:57 - test_stock_blocks - INFO - 成功连接到服务器: 180.153.18.170:7709
+2025-10-31 17:22:03 - test_stock_blocks - INFO - 已断开服务器连接
+2025-10-31 17:22:38 - test_stock_blocks - INFO - 开始测试股票 603043 的板块信息获取
+2025-10-31 17:22:38 - test_stock_blocks - INFO - 尝试连接到服务器: 119.147.212.81:7709
+2025-10-31 17:22:43 - test_stock_blocks - INFO - 尝试连接到服务器: 180.153.18.170:7709
+2025-10-31 17:22:43 - test_stock_blocks - INFO - 成功连接到服务器: 180.153.18.170:7709
+2025-10-31 17:22:48 - test_stock_blocks - INFO - 已断开服务器连接
+2025-10-31 17:25:52 - test_stock_blocks - INFO - 开始测试股票 603043 的板块信息获取
+2025-10-31 17:25:52 - test_stock_blocks - INFO - 尝试连接到服务器: 119.147.212.81:7709
+2025-10-31 17:25:57 - test_stock_blocks - INFO - 尝试连接到服务器: 180.153.18.170:7709
+2025-10-31 17:25:57 - test_stock_blocks - INFO - 成功连接到服务器: 180.153.18.170:7709
+2025-10-31 17:26:03 - test_stock_blocks - INFO - 已断开服务器连接
+2025-10-31 17:27:28 - test_stock_blocks - INFO - 开始测试股票 603043 的板块信息获取
+2025-10-31 17:27:28 - test_stock_blocks - INFO - 尝试连接到服务器: 119.147.212.81:7709
+2025-10-31 17:27:33 - test_stock_blocks - INFO - 尝试连接到服务器: 180.153.18.170:7709
+2025-10-31 17:27:33 - test_stock_blocks - INFO - 成功连接到服务器: 180.153.18.170:7709
+2025-10-31 17:27:48 - test_stock_blocks - INFO - 已断开服务器连接
+2025-10-31 17:27:58 - test_stock_blocks - INFO - 开始测试股票 000001 的板块信息获取
+2025-10-31 17:27:58 - test_stock_blocks - INFO - 尝试连接到服务器: 119.147.212.81:7709
+2025-10-31 17:28:03 - test_stock_blocks - INFO - 尝试连接到服务器: 180.153.18.170:7709
+2025-10-31 17:28:03 - test_stock_blocks - INFO - 成功连接到服务器: 180.153.18.170:7709
+2025-10-31 17:28:10 - test_stock_blocks - INFO - 已断开服务器连接
+2025-10-31 17:28:22 - test_stock_blocks - INFO - 开始测试股票 603043 的板块信息获取
+2025-10-31 17:28:22 - test_stock_blocks - INFO - 尝试连接到服务器: 119.147.212.81:7709
+2025-10-31 17:28:27 - test_stock_blocks - INFO - 尝试连接到服务器: 180.153.18.170:7709
+2025-10-31 17:28:28 - test_stock_blocks - INFO - 成功连接到服务器: 180.153.18.170:7709
+2025-10-31 17:28:34 - test_stock_blocks - INFO - 已断开服务器连接
+2025-10-31 17:29:14 - test_stock_blocks - INFO - 开始测试股票 603043 的板块信息获取
+2025-10-31 17:29:14 - test_stock_blocks - INFO - 尝试连接到服务器: 119.147.212.81:7709
+2025-10-31 17:29:19 - test_stock_blocks - INFO - 尝试连接到服务器: 180.153.18.170:7709
+2025-10-31 17:29:19 - test_stock_blocks - INFO - 成功连接到服务器: 180.153.18.170:7709
+2025-10-31 17:29:25 - test_stock_blocks - INFO - 已断开服务器连接
+2025-10-31 17:46:57 - test_stock_blocks - INFO - 开始测试股票 603043 的板块信息获取
+2025-10-31 17:46:57 - test_stock_blocks - INFO - 尝试连接到服务器: 119.147.212.81:7709
+2025-10-31 17:47:02 - test_stock_blocks - INFO - 尝试连接到服务器: 180.153.18.170:7709
+2025-10-31 17:47:03 - test_stock_blocks - INFO - 成功连接到服务器: 180.153.18.170:7709
+2025-10-31 17:47:05 - test_stock_blocks - ERROR - 获取 概念板块 失败: '通达信88'
+Traceback (most recent call last):
+  File "test_single_stock_blocks.py", line 83, in test_single_stock_blocks
+    blocks_by_name[blockname].append(code)
+KeyError: '通达信88'
+2025-10-31 17:47:05 - test_stock_blocks - ERROR - 测试过程中发生错误: 'industry'
+Traceback (most recent call last):
+  File "test_single_stock_blocks.py", line 130, in test_single_stock_blocks
+    print(f"  行业板块: {len(stock_blocks['industry'])} 个")
+KeyError: 'industry'
+2025-10-31 17:47:05 - test_stock_blocks - INFO - 已断开服务器连接
+2025-10-31 17:47:23 - test_stock_blocks - INFO - 开始测试股票 603043 的板块信息获取
+2025-10-31 17:47:23 - test_stock_blocks - INFO - 尝试连接到服务器: 119.147.212.81:7709
+2025-10-31 17:47:28 - test_stock_blocks - INFO - 尝试连接到服务器: 180.153.18.170:7709
+2025-10-31 17:47:28 - test_stock_blocks - INFO - 成功连接到服务器: 180.153.18.170:7709
+2025-10-31 17:47:31 - test_stock_blocks - ERROR - 获取 概念板块 失败: '通达信88'
+Traceback (most recent call last):
+  File "test_single_stock_blocks.py", line 83, in test_single_stock_blocks
+    blocks_by_name[blockname].append(code)
+KeyError: '通达信88'
+2025-10-31 17:47:31 - test_stock_blocks - ERROR - 测试过程中发生错误: 'industry'
+Traceback (most recent call last):
+  File "test_single_stock_blocks.py", line 133, in test_single_stock_blocks
+    total_blocks = len(stock_blocks['industry']) + len(stock_blocks['concept']) + len(stock_blocks['region'])
+KeyError: 'industry'
+2025-10-31 17:47:31 - test_stock_blocks - INFO - 已断开服务器连接
+2025-10-31 17:47:50 - test_stock_blocks - INFO - 开始测试股票 603043 的板块信息获取
+2025-10-31 17:47:50 - test_stock_blocks - INFO - 尝试连接到服务器: 119.147.212.81:7709
+2025-10-31 17:47:55 - test_stock_blocks - INFO - 尝试连接到服务器: 180.153.18.170:7709
+2025-10-31 17:47:55 - test_stock_blocks - INFO - 成功连接到服务器: 180.153.18.170:7709
+2025-10-31 17:47:58 - test_stock_blocks - ERROR - 获取 概念板块 失败: '通达信88'
+Traceback (most recent call last):
+  File "test_single_stock_blocks.py", line 83, in test_single_stock_blocks
+    blocks_by_name[blockname].append(code)
+KeyError: '通达信88'
+2025-10-31 17:47:58 - test_stock_blocks - INFO - 已断开服务器连接
+2025-10-31 17:49:52 - test_stock_blocks - INFO - 开始测试股票 603043 的板块信息获取
+2025-10-31 17:49:52 - test_stock_blocks - INFO - 尝试连接到服务器: 119.147.212.81:7709
+2025-10-31 17:49:57 - test_stock_blocks - INFO - 尝试连接到服务器: 180.153.18.170:7709
+2025-10-31 17:49:57 - test_stock_blocks - INFO - 成功连接到服务器: 180.153.18.170:7709
+2025-10-31 17:50:00 - test_stock_blocks - INFO - 已断开服务器连接
+2025-10-31 17:50:12 - test_stock_blocks - INFO - 开始测试股票 000001 的板块信息获取
+2025-10-31 17:50:12 - test_stock_blocks - INFO - 尝试连接到服务器: 119.147.212.81:7709
+2025-10-31 17:50:17 - test_stock_blocks - INFO - 尝试连接到服务器: 180.153.18.170:7709
+2025-10-31 17:50:17 - test_stock_blocks - INFO - 成功连接到服务器: 180.153.18.170:7709
+2025-10-31 17:50:21 - test_stock_blocks - INFO - 已断开服务器连接
+2025-10-31 17:52:15 - test_stock_blocks - INFO - 开始测试股票 603043 的板块信息获取
+2025-10-31 17:52:15 - test_stock_blocks - INFO - 尝试连接到服务器: 119.147.212.81:7709
+2025-10-31 17:52:20 - test_stock_blocks - INFO - 尝试连接到服务器: 180.153.18.170:7709
+2025-10-31 17:52:21 - test_stock_blocks - INFO - 成功连接到服务器: 180.153.18.170:7709
+2025-10-31 17:52:23 - test_stock_blocks - ERROR - 获取 概念板块 失败: '通达信88'
+Traceback (most recent call last):
+  File "test_single_stock_blocks.py", line 83, in test_single_stock_blocks
+    blocks_by_name[blockname].append(code)
+KeyError: '通达信88'
+2025-10-31 17:52:23 - test_stock_blocks - INFO - 已断开服务器连接
+2025-10-31 17:52:45 - test_stock_blocks - INFO - 开始测试股票 603043 的板块信息获取
+2025-10-31 17:52:45 - test_stock_blocks - INFO - 尝试连接到服务器: 119.147.212.81:7709
+2025-10-31 17:52:50 - test_stock_blocks - INFO - 尝试连接到服务器: 180.153.18.170:7709
+2025-10-31 17:52:51 - test_stock_blocks - INFO - 成功连接到服务器: 180.153.18.170:7709
+2025-10-31 17:52:54 - test_stock_blocks - INFO - 已断开服务器连接
+2025-10-31 17:53:16 - test_stock_blocks - INFO - 开始测试股票 603043 的板块信息获取
+2025-10-31 17:53:16 - test_stock_blocks - INFO - 尝试连接到服务器: 119.147.212.81:7709
+2025-10-31 17:53:21 - test_stock_blocks - INFO - 尝试连接到服务器: 180.153.18.170:7709
+2025-10-31 17:53:21 - test_stock_blocks - INFO - 成功连接到服务器: 180.153.18.170:7709
+2025-10-31 17:53:25 - test_stock_blocks - INFO - 已断开服务器连接
+2025-10-31 18:05:06 - test_stock_blocks - INFO - 开始测试股票 603043 的板块信息获取
+2025-10-31 18:05:06 - test_stock_blocks - INFO - 尝试连接到服务器: 119.147.212.81:7709
+2025-10-31 18:05:11 - test_stock_blocks - INFO - 尝试连接到服务器: 180.153.18.170:7709
+2025-10-31 18:05:11 - test_stock_blocks - INFO - 成功连接到服务器: 180.153.18.170:7709
+2025-10-31 18:05:14 - test_stock_blocks - INFO - 已断开服务器连接
+2025-11-03 14:04:42 - test_stock_blocks - INFO - 开始测试股票 603043 的板块信息获取
+2025-11-03 14:04:42 - test_stock_blocks - INFO - 尝试连接到服务器: 119.147.212.81:7709
+2025-11-03 14:04:47 - test_stock_blocks - INFO - 尝试连接到服务器: 180.153.18.170:7709
+2025-11-03 14:04:47 - test_stock_blocks - INFO - 成功连接到服务器: 180.153.18.170:7709
+2025-11-03 14:04:48 - test_stock_blocks - INFO - 已断开服务器连接
+2025-11-03 15:05:13 - test_stock_blocks - INFO - 开始测试股票 603043 的板块信息获取
+2025-11-03 15:05:13 - test_stock_blocks - INFO - 尝试连接到服务器: 119.147.212.81:7709
+2025-11-03 15:05:18 - test_stock_blocks - INFO - 尝试连接到服务器: 180.153.18.170:7709
+2025-11-03 15:05:18 - test_stock_blocks - INFO - 成功连接到服务器: 180.153.18.170:7709
+2025-11-03 15:05:18 - test_stock_blocks - INFO - 已断开服务器连接
+2025-11-04 05:42:09 - test_stock_blocks - INFO - 开始测试股票 603043 的板块信息获取
+2025-11-04 05:42:09 - test_stock_blocks - INFO - 尝试连接到服务器: 119.147.212.81:7709
+2025-11-04 05:42:14 - test_stock_blocks - INFO - 尝试连接到服务器: 180.153.18.170:7709
+2025-11-04 05:42:14 - test_stock_blocks - INFO - 成功连接到服务器: 180.153.18.170:7709
+2025-11-04 05:42:17 - test_stock_blocks - INFO - 已断开服务器连接
+2025-11-04 05:43:55 - test_stock_blocks - INFO - 开始测试股票 603043 的板块信息获取
+2025-11-04 05:43:55 - test_stock_blocks - INFO - 尝试连接到服务器: 119.147.212.81:7709
+2025-11-04 05:44:02 - test_stock_blocks - INFO - 尝试连接到服务器: 180.153.18.170:7709
+2025-11-04 05:44:02 - test_stock_blocks - INFO - 成功连接到服务器: 180.153.18.170:7709
+2025-11-04 05:44:05 - test_stock_blocks - INFO - 已断开服务器连接
+2025-11-04 05:51:05 - test_stock_blocks - INFO - 开始测试股票 603043 的板块信息获取
+2025-11-04 05:51:05 - test_stock_blocks - INFO - 尝试连接到服务器: 119.147.212.81:7709
+2025-11-04 05:51:10 - test_stock_blocks - INFO - 尝试连接到服务器: 180.153.18.170:7709
+2025-11-04 05:51:10 - test_stock_blocks - INFO - 成功连接到服务器: 180.153.18.170:7709
+2025-11-04 05:51:13 - test_stock_blocks - INFO - 已断开服务器连接
+2025-11-04 06:14:04 - test_stock_blocks - INFO - 开始测试股票 603043 的板块信息获取
+2025-11-04 06:14:04 - test_stock_blocks - INFO - 尝试连接到服务器: 119.147.212.81:7709
+2025-11-04 06:14:09 - test_stock_blocks - INFO - 尝试连接到服务器: 180.153.18.170:7709
+2025-11-04 06:14:10 - test_stock_blocks - INFO - 成功连接到服务器: 180.153.18.170:7709
+2025-11-04 06:14:10 - test_stock_blocks - INFO - 已断开服务器连接
+2025-11-04 06:14:26 - test_stock_blocks - INFO - 开始测试股票 603043 的板块信息获取
+2025-11-04 06:14:26 - test_stock_blocks - INFO - 尝试连接到服务器: 119.147.212.81:7709
+2025-11-04 06:14:31 - test_stock_blocks - INFO - 尝试连接到服务器: 180.153.18.170:7709
+2025-11-04 06:14:31 - test_stock_blocks - INFO - 成功连接到服务器: 180.153.18.170:7709
+2025-11-04 06:14:32 - test_stock_blocks - INFO - 已断开服务器连接
+2025-11-04 06:16:41 - test_stock_blocks - INFO - 开始测试股票 603043 的板块信息获取
+2025-11-04 06:16:41 - test_stock_blocks - INFO - 尝试连接到服务器: 119.147.212.81:7709
+2025-11-04 06:16:46 - test_stock_blocks - INFO - 尝试连接到服务器: 180.153.18.170:7709
+2025-11-04 06:16:46 - test_stock_blocks - INFO - 成功连接到服务器: 180.153.18.170:7709
+2025-11-04 06:16:47 - test_stock_blocks - INFO - 已断开服务器连接
+2025-11-04 06:17:27 - test_stock_blocks - INFO - 开始测试股票 002045 的板块信息获取
+2025-11-04 06:17:27 - test_stock_blocks - INFO - 尝试连接到服务器: 119.147.212.81:7709
+2025-11-04 06:17:32 - test_stock_blocks - INFO - 尝试连接到服务器: 180.153.18.170:7709
+2025-11-04 06:17:32 - test_stock_blocks - INFO - 成功连接到服务器: 180.153.18.170:7709
+2025-11-04 06:17:33 - test_stock_blocks - INFO - 已断开服务器连接
+2025-11-04 06:18:29 - test_stock_blocks - INFO - 开始测试股票 002910 的板块信息获取
+2025-11-04 06:18:29 - test_stock_blocks - INFO - 尝试连接到服务器: 119.147.212.81:7709
+2025-11-04 06:18:34 - test_stock_blocks - INFO - 尝试连接到服务器: 180.153.18.170:7709
+2025-11-04 06:18:34 - test_stock_blocks - INFO - 成功连接到服务器: 180.153.18.170:7709
+2025-11-04 06:18:35 - test_stock_blocks - INFO - 已断开服务器连接
+2025-11-04 06:21:12 - test_stock_blocks - INFO - 开始测试股票 603043 的板块信息获取
+2025-11-04 06:21:12 - test_stock_blocks - INFO - 尝试连接到服务器: 119.147.212.81:7709
+2025-11-04 06:21:17 - test_stock_blocks - INFO - 尝试连接到服务器: 180.153.18.170:7709
+2025-11-04 06:21:17 - test_stock_blocks - INFO - 成功连接到服务器: 180.153.18.170:7709
+2025-11-04 06:21:18 - test_stock_blocks - INFO - 已断开服务器连接
+2025-11-04 06:21:56 - test_stock_blocks - INFO - 开始测试股票 603043 的板块信息获取
+2025-11-04 06:21:56 - test_stock_blocks - INFO - 尝试连接到服务器: 119.147.212.81:7709
+2025-11-04 06:22:01 - test_stock_blocks - INFO - 尝试连接到服务器: 180.153.18.170:7709
+2025-11-04 06:22:01 - test_stock_blocks - INFO - 成功连接到服务器: 180.153.18.170:7709
+2025-11-04 06:22:02 - test_stock_blocks - INFO - 已断开服务器连接
+2025-11-04 06:28:53 - test_stock_blocks - INFO - 开始测试股票 603043 的板块信息获取
+2025-11-04 06:28:53 - test_stock_blocks - INFO - 尝试连接到服务器: 119.147.212.81:7709
+2025-11-04 06:28:59 - test_stock_blocks - INFO - 尝试连接到服务器: 180.153.18.170:7709
+2025-11-04 06:28:59 - test_stock_blocks - INFO - 成功连接到服务器: 180.153.18.170:7709
+2025-11-04 06:29:00 - test_stock_blocks - INFO - 已断开服务器连接
+2025-11-04 06:35:26 - test_stock_blocks - INFO - 开始测试股票 603043 的板块信息获取
+2025-11-04 06:35:26 - test_stock_blocks - INFO - 尝试连接到服务器: 119.147.212.81:7709
+2025-11-04 06:35:31 - test_stock_blocks - INFO - 尝试连接到服务器: 180.153.18.170:7709
+2025-11-04 06:35:32 - test_stock_blocks - INFO - 成功连接到服务器: 180.153.18.170:7709
+2025-11-04 06:35:32 - test_stock_blocks - INFO - 已断开服务器连接
+2025-11-04 06:37:02 - test_stock_blocks - INFO - 开始测试股票 603043 的板块信息获取
+2025-11-04 06:37:02 - test_stock_blocks - INFO - 尝试连接到服务器: 119.147.212.81:7709
+2025-11-04 06:37:07 - test_stock_blocks - INFO - 尝试连接到服务器: 180.153.18.170:7709
+2025-11-04 06:37:07 - test_stock_blocks - INFO - 成功连接到服务器: 180.153.18.170:7709
+2025-11-04 06:37:08 - test_stock_blocks - INFO - 已断开服务器连接
+2025-11-04 06:37:45 - test_stock_blocks - INFO - 开始测试股票 002045 的板块信息获取
+2025-11-04 06:37:45 - test_stock_blocks - INFO - 尝试连接到服务器: 119.147.212.81:7709
+2025-11-04 06:37:50 - test_stock_blocks - INFO - 尝试连接到服务器: 180.153.18.170:7709
+2025-11-04 06:37:50 - test_stock_blocks - INFO - 成功连接到服务器: 180.153.18.170:7709
+2025-11-04 06:37:51 - test_stock_blocks - INFO - 已断开服务器连接
+2025-11-04 06:38:31 - test_stock_blocks - INFO - 开始测试股票 002910 的板块信息获取
+2025-11-04 06:38:31 - test_stock_blocks - INFO - 尝试连接到服务器: 119.147.212.81:7709
+2025-11-04 06:38:36 - test_stock_blocks - INFO - 尝试连接到服务器: 180.153.18.170:7709
+2025-11-04 06:38:36 - test_stock_blocks - INFO - 成功连接到服务器: 180.153.18.170:7709
+2025-11-04 06:38:37 - test_stock_blocks - INFO - 已断开服务器连接
